@@ -1,6 +1,7 @@
-// Recreates the "2048x2048 vs 2049x2049 transpose" benchmark from the post and the
-// experiments needed to check each claim of its critique, plus the proposed faster
-// kernel (cache tiling + 8x8 AVX2 register transpose).
+// Recreates the "2048x2048 vs 2049x2049 transpose" demo by Egor Garbuz
+// (https://www.linkedin.com/in/garbuzegor/) and the experiments needed to check each
+// claim of its critique, plus the proposed faster kernel (cache tiling + 8x8 AVX2
+// register transpose).
 //
 // Build: build.bat (MSVC, /O2 /arch:AVX2).  Run: power_of_two.exe [sections], e.g. "ACH".
 #define NOMINMAX

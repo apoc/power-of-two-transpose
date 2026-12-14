@@ -2,7 +2,7 @@
 
 Why transposing a 2048×2048 float matrix is about 4× slower than 2049×2049, what actually causes it, and what fixes it.
 
-The benchmark reproduces the naive transpose from a LinkedIn post, tests the claims made about it, and adds a tiled AVX2 version.
+The original demo, the naive kernel below and the 2048 vs 2049 observation, is by [Egor Garbuz](https://www.linkedin.com/in/garbuzegor/) and was posted on LinkedIn. This repo reproduces it, tests the claims made about it, and adds a tiled AVX2 version.
 
 ```cpp
 void transpose(const float* src, float* dst, int n) {
